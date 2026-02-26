@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+body {
+    font-family: "Sriracha", cursive;
+    background-color: rgb(228, 192, 146);
+    background-image: url("images/pixaguck-duck-7406987_1280.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+div {
+    width: 600px;
+    background-color: aliceblue;
+    text-align: center;
+}

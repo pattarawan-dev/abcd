@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+header {
+    background-color: darkgrey;
+    color: aliceblue;
+    padding: 100px 0;
+    text-align: center;
+}
+nav {
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+}
+body {
+    font-family: "Sriracha", cursive;
+    background-color: rgb(228, 192, 146);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: #333;
+}
+
+nav ul li {
+  position: relative;
+  display: inline-block;
+}
+
+nav ul li a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li:hover {
+  background-color: #555;
+}
+
+nav ul li ul {
+  display: none;
+  position: absolute;
+  background-color: #444;
+  min-width: 150px;
+}
+
+
+nav ul li:hover ul {
+  display: block;
+}
+
+nav ul li ul li {
+  display: block;
+}
+
+main {
+  width: 600px;
+  height: auto;
+  background-attachment: fixed;
+  background-color: aliceblue;
+  align-items: center;
+}
